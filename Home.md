@@ -44,60 +44,51 @@ graph TD
 
 ## Course Roadmap
 
-Session links are added as each session's materials are published.
+Session links are added as each session's materials are published. 🧪 marks a hands-on lab.
 
 ### Block I: Big Data Foundations
-*   **[01. Big Data Primer](https://github.com/ie-tech-university/modern-data-architectures-i/tree/main/session-01-big-data-primer)**
-    *   *Foundations: the 4 Vs, the origins of Hadoop, use cases, the Big Data ecosystem and the OSBDET course environment.*
-    *   [1.1 Course Introduction](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-01-big-data-primer/lecture-1-1-course-introduction.md) · [1.2 Big Data Primer](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-01-big-data-primer/lecture-1-2-big-data-primer.md) · [1.3 Course Environment](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-01-big-data-primer/lecture-1-3-course-environment.md)
+| # | Session | What you'll learn | Materials |
+|:-:|---|---|---|
+| 01 | **[Big Data Primer](https://github.com/ie-tech-university/modern-data-architectures-i/tree/main/session-01-big-data-primer)** | The 4 Vs, the origins of Hadoop, use cases, the Big Data ecosystem and the OSBDET course environment | [Introduction](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-01-big-data-primer/lecture-1-1-course-introduction.md) · [Primer](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-01-big-data-primer/lecture-1-2-big-data-primer.md) · [Environment](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-01-big-data-primer/lecture-1-3-course-environment.md) |
 
 ### Block II: Data Ingestion
-*   **[02. Data Ingestion](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-02-data-ingestion/lecture-2-1-data-ingestion.md)**
-    *   *Ingestion: data sources, ingestion challenges and choosing a tool for each scenario.*
-*   **[03. Apache NiFi](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-03-apache-nifi/lecture-3-1-apache-nifi.md)**
-    *   *Flow-based ingestion: FlowFiles, processors, NiFi architecture and alternatives such as Airflow.*
-*   **04. Lab: Data Ingestion**
-    *   *Hands-on: building an ingestion flow in the course environment.*
+| # | Session | What you'll learn | Materials |
+|:-:|---|---|---|
+| 02 | **[Data Ingestion](https://github.com/ie-tech-university/modern-data-architectures-i/tree/main/session-02-data-ingestion)** | Data sources, ingestion challenges and choosing a tool for each scenario | [Notes](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-02-data-ingestion/lecture-2-1-data-ingestion.md) |
+| 03 | **[Apache NiFi](https://github.com/ie-tech-university/modern-data-architectures-i/tree/main/session-03-apache-nifi)** | FlowFiles, processors, NiFi architecture and alternatives such as Airflow | [Notes](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-03-apache-nifi/lecture-3-1-apache-nifi.md) |
+| 04 | **[Lab: Data Ingestion](https://github.com/ie-tech-university/modern-data-architectures-i/tree/main/session-04-data-ingestion-lab)** | Ingesting Transport for London bike point data with Apache NiFi: InvokeHTTP, data provenance and exporting flow definitions | [Lab guide](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-04-data-ingestion-lab/lab-4-1-tfl-nifi-data-ingestion.md) · [Flow definition](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-04-data-ingestion-lab/TfL_Bike_Points_info_to_MinIO_%28S3%29.json) |
 
 ### Block III: Data Storage
-*   **05. Data Storage**
-    *   *Storage: storage needs in Big Data projects and options depending on requirements.*
-*   **06. Batch & Streaming Storage**
-    *   *Distributed storage: HDFS, S3, data lakes and Apache Kafka.*
-*   **07. Lab: Data Storage**
-    *   *Hands-on: working with distributed storage in the course environment.*
+| # | Session | What you'll learn | Materials |
+|:-:|---|---|---|
+| 05 | Data Storage | Storage needs in Big Data projects and options depending on requirements | — |
+| 06 | Batch & Streaming Storage | HDFS, S3, data lakes and Apache Kafka | — |
+| 07 | Lab: Data Storage | Working with distributed storage in the course environment | — |
 
 ### Block IV: Data Processing
-*   **08. Data Processing**
-    *   *Paradigms: batch and streaming processing for different use cases.*
-*   **09. Apache Hadoop**
-    *   *The original stack: YARN, HDFS and MapReduce.*
-*   **10. Apache Spark**
-    *   *Unified analytics: what Spark is and its typical use cases.*
+| # | Session | What you'll learn | Materials |
+|:-:|---|---|---|
+| 08 | Data Processing | Batch and streaming processing for different use cases | — |
+| 09 | Apache Hadoop | The original stack: YARN, HDFS and MapReduce | — |
+| 10 | Apache Spark | What Spark is and its typical use cases | — |
 
 ### Block V: Spark APIs & Analytics
-*   **11. Spark Data APIs**
-    *   *Abstractions: the low-level API (RDDs) and the Structured API.*
-*   **12. Spark Data Sources API**
-    *   *Connectivity: core and community data sources, DataFrames and MongoDB.*
-*   **13. DataFrames API I**
-    *   *Basics: schemas, rows, columns, expressions, conditions and types.*
-*   **14. DataFrames API II**
-    *   *Advanced: aggregations, joins and UDFs.*
-*   **15. Lab: DataFrames API**
-    *   *Hands-on: transforming data with the DataFrame API.*
-*   **16. Reference Exploratory Data Analysis**
-    *   *Case study: exploratory analysis of US flights with Spark.*
-*   **17. Spark SQL API**
-    *   *SQL: querying distributed data with Spark SQL.*
-*   **18. Lab: Spark SQL**
-    *   *Hands-on: solving analytical questions with Spark SQL.*
+| # | Session | What you'll learn | Materials |
+|:-:|---|---|---|
+| 11 | Spark Data APIs | The low-level API (RDDs) and the Structured API | — |
+| 12 | Spark Data Sources API | Core and community data sources, DataFrames and MongoDB | — |
+| 13 | DataFrames API I | Schemas, rows, columns, expressions, conditions and types | — |
+| 14 | DataFrames API II | Aggregations, joins and UDFs | — |
+| 15 | Lab: DataFrames API | Transforming data with the DataFrame API | — |
+| 16 | Reference Exploratory Data Analysis | Exploratory analysis of US flights with Spark | — |
+| 17 | Spark SQL API | Querying distributed data with Spark SQL | — |
+| 18 | Lab: Spark SQL | Solving analytical questions with Spark SQL | — |
 
 ### Block VI: Review & Final Exam
-*   **19. Course Review**
-    *   *Consolidation: a recap of the whole Big Data lifecycle.*
-*   **20. Final Exam**
-    *   *Assessment: cumulative multiple-choice test.*
+| # | Session | What you'll learn | Materials |
+|:-:|---|---|---|
+| 19 | Course Review | A recap of the whole Big Data lifecycle | — |
+| 20 | Final Exam | Cumulative multiple-choice test | — |
 
 ## Assessment
 | Component | Weight |
