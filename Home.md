@@ -1,28 +1,32 @@
 # Modern Data Architectures for Big Data I
 
-Welcome to the **Master in Management (MIM)** Modern Data Architectures for Big Data I course at IE University.
+Welcome to the **Modern Data Architectures for Big Data I** course at IE University.
 
-This Wiki serves as your primary textbook and concepts guide. Here you will find the theoretical foundations for every session, the course environment setup, and the guidelines for our labs.
+This Wiki is your guide to the course: the materials for every session, the course environment setup and the hands-on labs. All materials live in the [course repository](https://github.com/ie-tech-university/modern-data-architectures-i).
 
 ## Professor
-**Gustavo Martin Vela**  
-AI Engineer at IBERDROLA  
+**Gustavo Martín Vela**  
+AI cybersecurity, data engineering, data science and data architecture  
 [gustavom@faculty.ie.edu](mailto:gustavom@faculty.ie.edu)
 
-## Learning Objectives
-* Explain how modern Big Data architectures support scalable, data-driven organizations.
-* Compare ingestion, storage and processing approaches by scalability, latency and reliability.
-* Describe the core components and principles behind Apache NiFi, Apache Kafka and Apache Spark.
-* Design simple end-to-end Big Data pipelines integrating ingestion, storage and distributed processing.
-* Transform and analyze large datasets with Spark DataFrames and Spark SQL.
+## Objectives
+By the end of this course you will:
+1. Have a **global overview of big data** and the key concepts behind it.
+2. Understand the **benefits of big data** and how companies use it to improve their business.
+3. **Use some of the main technologies** in the big data ecosystem and understand what they are used for.
+4. Study the most common **big data architectures and platforms** used by companies.
+5. Establish the **foundations for the courses** coming up next term (*Modern Data Architectures for Big Data II*).
+6. Take your **first steps with Apache Spark**, the industry-leading framework for big data analytics.
+7. Become familiar with the **tools used by data engineers and data scientists**.
+8. Be encouraged to pursue your **own projects and initiatives** through exercises and labs.
 
 ## Getting Started
-1. Check that your laptop meets the **minimum requirements**: 16 GB RAM and at least 50 GB of free disk.
+1. Check that your laptop meets the **requirements**: 16 GB RAM (8 GB might work) and at least **50 GB of free disk**.
 2. Install the course environment, **OSBDET 2026**, following the [Course Environment guide](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-02-osbdet-and-foundations/lecture-02-01-course-environment.md):
-   * Windows and Intel Macs: **VirtualBox** journey.
-   * Apple Silicon Macs (M1–M4): **UTM** journey.
+   * Windows laptops and Intel MacBooks: **VirtualBox** journey (amd64).
+   * Apple Silicon MacBooks (M1–M4): **UTM** journey (arm64).
 3. Open OSBDET's WebUI at `http://localhost:2026` and use **OSBDET's Jupyter** at `http://localhost:28888/lab`, not your local one.
-4. Clone the main repository to access the session materials:
+4. Clone the course repository to access the session materials:
    `git clone https://github.com/ie-tech-university/modern-data-architectures-i.git`
 
 ## Course Architecture
@@ -31,20 +35,16 @@ graph TD
     B1[Block I: Big Data Foundations] --> B2[Block II: Data Ingestion]
     B2 --> B3[Block III: Data Storage]
     B3 --> B4[Block IV: Data Processing]
-    B4 --> B5[Block V: Spark APIs & Analytics]
-    B5 --> B6[Block VI: Review & Final Exam]
 
     style B1 fill:#f9f9f9,stroke:#333,stroke-width:2px
     style B2 fill:#f9f9f9,stroke:#333,stroke-width:2px
     style B3 fill:#f9f9f9,stroke:#333,stroke-width:2px
     style B4 fill:#f9f9f9,stroke:#333,stroke-width:2px
-    style B5 fill:#f9f9f9,stroke:#333,stroke-width:2px
-    style B6 fill:#f9f9f9,stroke:#333,stroke-width:2px
 ```
 
 ## Course Roadmap
 
-Session links are added as each session's materials are published. 🧪 marks a hands-on lab.
+Each session links to its folder and materials in the course repository. Every lecture and lab also has an HTML slide deck in its session folder. 🧪 marks a hands-on lab.
 
 ### Block I: Big Data Foundations
 | # | Session | What you'll learn | Materials |
@@ -73,24 +73,6 @@ Session links are added as each session's materials are published. 🧪 marks a 
 | 10 | **[Apache Hadoop](https://github.com/ie-tech-university/modern-data-architectures-i/tree/main/session-10-apache-hadoop)** | The original stack: HDFS, YARN and MapReduce, plus an optional MapReduce lab on MovieLens with Hadoop Streaming and Python | [Notes](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-10-apache-hadoop/lecture-10-01-apache-hadoop.md) · [🧪 Optional lab](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-10-apache-hadoop/lab-10-01-movielens-mapreduce.md) · [Genres mapper](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-10-apache-hadoop/genres-mapper.py) · [Genres reducer](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-10-apache-hadoop/genres-reducer.py) · [Rating mapper](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-10-apache-hadoop/movie-rating-mapper.py) · [Rating reducer](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-10-apache-hadoop/movie-rating-reducer.py) |
 | 11 | **[Apache Spark](https://github.com/ie-tech-university/modern-data-architectures-i/tree/main/session-11-apache-spark)** | Hadoop vs Spark, Spark 4 architecture (driver, executors, SparkSession), Spark in OSBDET, and the MovieLens lab in PySpark on Databricks Free Edition | [Notes](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-11-apache-spark/lecture-11-01-apache-spark.md) · [🧪 Databricks lab](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-11-apache-spark/lab-11-01-movielens-pyspark-databricks.md) · [Lab notebook](https://github.com/ie-tech-university/modern-data-architectures-i/blob/main/session-11-apache-spark/lab-11-01-movielens-pyspark-databricks.ipynb) |
 
-### Block V: Spark APIs & Analytics
-| # | Session | What you'll learn | Materials |
-|:-:|---|---|---|
-| 12 | Spark Data APIs | The low-level API (RDDs) and the Structured API | — |
-| 13 | Spark Data Sources API | Core and community data sources, DataFrames and MongoDB | — |
-| 14 | DataFrames API I | Schemas, rows, columns, expressions, conditions and types | — |
-| 15 | DataFrames API II | Aggregations, joins and UDFs | — |
-| 16 🧪 | Lab: DataFrames API | Transforming data with the DataFrame API | — |
-| 17 | Reference Exploratory Data Analysis | Exploratory analysis of US flights with Spark | — |
-| 18 | Spark SQL API | Querying distributed data with Spark SQL | — |
-| 19 🧪 | Lab: Spark SQL | Solving analytical questions with Spark SQL | — |
-
-### Block VI: Review & Final Exam
-| # | Session | What you'll learn | Materials |
-|:-:|---|---|---|
-| 20 | Course Review | A recap of the whole Big Data lifecycle | — |
-| 21 | Final Exam | Cumulative multiple-choice test | — |
-
 ## Assessment
 | Component | Weight |
 |---|---|
@@ -98,7 +80,7 @@ Session links are added as each session's materials are published. 🧪 marks a 
 | Hands-on laboratories | 10% |
 | Intermediate test | 20% |
 | Final exam | 30% |
-| Group assignment: deliverable and presentation | 15% |
+| Group assignment: deliverables and presentation | 15% |
 | Group assignment: individual technical walkthrough | 15% |
 
-> You need at least **5 out of 10** in both the intermediate test and the final exam to pass the course.
+> Attendance is **mandatory**: more than 20% absences means a 0 in class participation, and more than 30% means failing the course.
